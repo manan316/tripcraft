@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tripcraft
+    env: python
+    buildCommand: "npm install && npm run build && pip install -e . && alembic upgrade head"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: APP_NAME
+        value: TripCraft
+      - key: CONTACT_EMAIL
+        value: manan.316@outlook.com
