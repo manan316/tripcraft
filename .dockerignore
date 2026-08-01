@@ -1,0 +1,11 @@
+node_modules/
+dist/
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+tripcraft.db
+*.log
+.git/
+.pytest_cache/
